@@ -1,0 +1,6 @@
+{
+  "name": "Al-Meeqat Umrah Services",
+  "description": "Guided Umrah pilgrimage services featuring visa coordination, Haram-adjacent stays, private transfers between Makkah and Madinah, and direct inquiry support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

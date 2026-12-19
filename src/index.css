@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-alabaster: #f8f9f7;
+  --color-limestone: #e1e5e2;
+  --color-stone-muted: #55615c;
+  --color-ink: #141e1b;
+  --color-emerald-deep: #0f3d34;
+  --color-emerald-dark: #0b2e27;
+  --color-emerald-soft: #1a5448;
+  --color-brass: #946d24;
+  --color-brass-light: #c8a255;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-alabaster);
+    color: var(--color-ink);
+    scroll-padding-top: 5rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle Islamic geometric 8-point lattice pattern used sparingly on emerald inquiry panel */
+.islamic-lattice-surface {
+  background-image: url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C8A255' stroke-opacity='0.14' stroke-width='0.9'%3E%3Cpath d='M36 6 L44.8 27.2 L66 36 L44.8 44.8 L36 66 L27.2 44.8 L6 36 L27.2 27.2 Z'/%3E%3Crect x='17' y='17' width='38' height='38'/%3E%3Crect x='17' y='17' width='38' height='38' transform='rotate(45 36 36)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 72px 72px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
